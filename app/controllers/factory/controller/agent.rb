@@ -7,7 +7,6 @@ module Factory
     include Com::Controller::Admin
 
     included do
-      before_action :require_org_member
       before_action :require_role
     end
 
