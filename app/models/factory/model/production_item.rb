@@ -55,7 +55,7 @@ module Factory
     def to_esc(qr, aim: 'label')
       qr.text production.word
       qr.text code
-      qr.qrcode_right(enter_url)
+      qr.qrcode(enter_url, align: 'right')
       qr.render
       qr
     end

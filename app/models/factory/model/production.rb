@@ -206,7 +206,7 @@ module Factory
         y: 40,
         width: 12
       )
-      pr.qrcode_right(enter_url)
+      pr.qrcode(enter_url, align: 'right')
       pr
     end
 
