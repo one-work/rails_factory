@@ -47,6 +47,14 @@
       data: { turbo_frame: 'panel', action: 'menu-popup#enter' },
       class: active_helper(controllers: ['logos'], item: 'cell button is-fullwidth', active: 'cell button is-fullwidth is-active')
     ) do %>
-  <span><%= t('factory.panel.logos.index.title') %></span>
+    <span><%= t('factory.panel.logos.index.title') %></span>
+  <% end %>
+  <%=
+    link_to(
+      { controller: 'factory/panel/barcodes' },
+      data: { turbo_frame: 'panel', action: 'menu-popup#enter' },
+      class: active_helper(controllers: ['barcodes'], item: 'cell button is-fullwidth', active: 'cell button is-fullwidth is-active')
+    ) do %>
+    <span><%= t('factory.panel.barcodes.index.title') %></span>
   <% end %>
 </div>

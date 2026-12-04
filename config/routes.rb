@@ -326,6 +326,7 @@ Rails.app.routes.draw do
       end
       resources :unifiers
       resources :logos
+      resources :barcodes
     end
   end
 
