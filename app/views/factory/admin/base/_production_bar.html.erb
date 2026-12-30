@@ -8,68 +8,68 @@
     <li class="<%= active_helper(productions: ['show', 'edit'], active: 'is-active') %>">
       <%= link_to({ controller: 'factory/admin/productions', action: 'show', product_id: @production.product_id, id: @production.id }) do %>
         <%= svg_tag 'circle-info' %>
-        <span class="ml-1"><%= t('.productions.show.title') %></span>
+        <span><%= t('.productions.show.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'production_parts', active: 'is-active') %>">
       <%= link_to({ controller: 'production_parts', production_id: @production.id }) do %>
         <%= svg_tag 'folder-tree' %>
-        <span class="ml-1"><%= t('.production_parts.index.title') %></span>
+        <span><%= t('.production_parts.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'production_plans', active: 'is-active') %>">
       <%= link_to({ controller: 'production_plans', production_id: @production.id }) do %>
         <%= svg_tag 'hammer' %>
-        <span class="ml-1"><%= t('.production_plans.index.title') %></span>
+        <span><%= t('.production_plans.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'production_items', active: 'is-active') %>">
       <%= link_to({ controller: 'production_items', production_id: @production.id }) do %>
         <%= svg_tag 'list' %>
-        <span class="ml-1"><%= t('.production_items.index.title') %></span>
+        <span><%= t('.production_items.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controller: 'production/provides', production_id: @production.id, active: 'is-active') %>">
       <%= link_to({ controller: 'production/provides', production_id: @production.id }) do %>
         <%= svg_tag 'building' %>
-        <span class="ml-1"><%= t('factory.admin.production.provides.index.title') %></span>
+        <span><%= t('factory.admin.production.provides.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'purchase_items', active: 'is-active') %>">
       <%= link_to({ controller: 'purchase_items', production_id: @production.id }) do %>
         <%= svg_tag 'shop' %>
-        <span class="ml-1"><%= t('.purchase_items.index.title') %></span>
+        <span><%= t('.purchase_items.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'production_spaces', active: 'is-active') %>">
       <%= link_to({ controller: 'production_spaces', production_id: @production.id }) do %>
         <%= svg_tag 'laptop' %>
-        <span class="ml-1"><%= t('.production_spaces.index.title') %></span>
+        <span><%= t('.production_spaces.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'stock_logs', active: 'is-active') %>">
       <%= link_to({ controller: 'stock_logs', production_id: @production.id }) do %>
         <%= svg_tag 'clock-rotate-left' %>
-        <span class="ml-1"><%= t('.stock_logs.index.title') %></span>
+        <span><%= t('.stock_logs.index.title') %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'trade_items', active: 'is-active') %>">
       <%= link_to({ controller: 'trade_items', production_id: @production.id }) do %>
         <%= svg_tag 'cart-shopping' %>
-        <span class="ml-1"><%= t('.trade_items.index.title') %></span>
+        <span><%= t('.trade_items.index.title') %></span>
       <% end %>
     </li>
     <li>
       <%= link_to({ controller: 'rent_charges', production_id: @production.id }) do %>
         <%= svg_tag 'clock-rotate-left' %>
-        <span class="ml-1"><%= t('.rent_charges.index.title') %></span>
+        <span><%= t('.rent_charges.index.title') %></span>
         <span class="ml-1"><%= @production.rent_charges_count %></span>
       <% end %>
     </li>
     <li class="<%= active_helper(controllers: 'addresses', active: 'is-active') %>">
       <%= link_to({ controller: 'addresses', production_id: @production.id }) do %>
         <%= svg_tag 'location-dot' %>
-        <span class="ml-1"><%= t('.addresses.index.title') %></span>
+        <span><%= t('.addresses.index.title') %></span>
       <% end %>
     </li>
   </ul>
